@@ -1,5 +1,9 @@
+
 # Power-Bi-Business-insight-360
 Business Insights 360 dashboard for AtliQ Hardware using Power BI, MySQL, and Excel. Covers Finance, Sales, Marketing, and Supply Chain with KPIs like Net Sales, Gross Margin, and Profit. Delivers actionable insights through data modeling, DAX, and interactive visuals to drive informed decisions.
+
+**Dashboard Link:** https://app.powerbi.com/view?r=eyJrIjoiNjQ1ZGIzOGYtNDUwYi00MTZkLWE1ODItYTkzZTUzYzI1OGJmIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9
+
 
 # Project Overview
 
@@ -89,5 +93,5 @@ The **Business Insights 360 Dashboard** provides a unified view of AtliQ Hardwar
 
 ✨ This project highlights how **data analytics and Power BI** can transform raw data into actionable intelligence for sustainable business growth.
 
-Dashboard Link: https://app.powerbi.com/groups/me/reports/44adeabf-57ab-4296-9de2-f2a5ccf5341c?ctid=c6e549b3-5f45-4032-aae9-d4244dc5b2c4&pbi_source=LinkShare
+
 
