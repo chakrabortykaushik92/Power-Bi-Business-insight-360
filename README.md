@@ -89,5 +89,5 @@ The **Business Insights 360 Dashboard** provides a unified view of AtliQ Hardwar
 
 ✨ This project highlights how **data analytics and Power BI** can transform raw data into actionable intelligence for sustainable business growth.
 
-
+Dashboard Link: https://app.powerbi.com/groups/me/reports/44adeabf-57ab-4296-9de2-f2a5ccf5341c?ctid=c6e549b3-5f45-4032-aae9-d4244dc5b2c4&pbi_source=LinkShare
 
